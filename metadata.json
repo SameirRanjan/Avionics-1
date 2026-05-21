@@ -1,0 +1,6 @@
+{
+  "name": "AeroLab Systems",
+  "description": "An interactive, high-density aerospace simulation suite featuring an animated Wiring Engine, 2D PCB Visualizer, Virtual Oscilloscope, Mission Control dashboard, and server-side real-time AI Diagnostician.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
